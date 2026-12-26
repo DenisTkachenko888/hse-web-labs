@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+.card {
+    width: 340px;
+    max-width: calc(100% - 32px);
+    margin: 50px auto;
+    padding: 20px;
+    background-color: rgb(216, 69, 59);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin: 0 0 18px;
+    font-size: 26px;
+}
+
+.card p {
+    margin: 12px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: white;
+    color: #333;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #dddddd;
+}
+
+#quest-select {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: white;
+}
+
+#overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    width: 280px;
+    max-width: calc(100% - 32px);
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.modal button {
+    margin: 10px 0 0;
+    background-color: #eeeeee;
+}
+
+.modal button:hover {
+    background-color: #dddddd;
+}
+
+.hidden,
+#overlay.hidden {
+    display: none;
+}
